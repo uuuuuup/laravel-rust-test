@@ -1,5 +1,5 @@
 use laravel::inertia::{self, Page};
 
-pub async fn show() -> Page {
+pub async fn index() -> Page {
     inertia::render("dashboard/DashboardPage", ())
 }
