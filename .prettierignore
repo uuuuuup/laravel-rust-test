@@ -1,0 +1,7 @@
+**/*.md
+resources/views/**
+public/**
+target/**
+package-lock.json
+.agents/**
+.github/**
