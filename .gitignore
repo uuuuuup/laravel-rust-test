@@ -9,7 +9,9 @@
 /.idea
 /.nova
 /.vite
-/.vscode
+/.vscode/*
+!/.vscode/launch.json
+!/.vscode/tasks.json
 /.zed
 /bootstrap/ssr
 /node_modules
